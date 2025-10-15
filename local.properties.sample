@@ -1,0 +1,20 @@
+# SIAP UNDIP Schedule - Android App
+# Local Properties Template
+#
+# Copy this file to local.properties and update the values
+
+# SDK Location
+# Replace with your Android SDK path
+# Windows: C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+# Mac: /Users/YourName/Library/Android/sdk
+# Linux: /home/yourname/Android/Sdk
+sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+
+# API Configuration (Optional - can be set in AppModule.kt instead)
+# api.base.url=https://your-api-url.com/
+
+# Keystore Configuration (For release builds)
+# keystore.path=/path/to/your/keystore.jks
+# keystore.password=your_password
+# key.alias=your_key_alias
+# key.password=your_key_password

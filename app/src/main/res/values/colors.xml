@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme colors matching PWA -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Light theme -->
+    <color name="background_light">#FFFFFFFF</color>
+    <color name="foreground_light">#FF141414</color>
+
+    <!-- Dark theme -->
+    <color name="background_dark">#FF141414</color>
+    <color name="foreground_dark">#FFFAFAFA</color>
+    <color name="card_dark">#FF343434</color>
+
+    <!-- Subject colors -->
+    <color name="subject_blue">#FF3B82F6</color>
+    <color name="subject_purple">#FF8B5CF6</color>
+    <color name="subject_pink">#FFEC4899</color>
+    <color name="subject_green">#FF10B981</color>
+    <color name="subject_yellow">#FFF59E0B</color>
+    <color name="subject_red">#FFEF4444</color>
+    <color name="subject_indigo">#FF6366F1</color>
+    <color name="subject_teal">#FF14B8A6</color>
+    <color name="subject_orange">#FFF97316</color>
+</resources>
